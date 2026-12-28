@@ -1,6 +1,6 @@
-import { createWorld, openWorld, HOUR } from '../engine/living-timeline.js'
+import { createWorld, openWorld, HOUR } from 'ordinary-hours'
 
-export const version = '0.3.0-alpha.3'
+export const version = '0.3.0-alpha.4'
 
 export function worldTime({ epoch, speed }, now = Date.now()) {
   const origin = Date.parse(epoch)

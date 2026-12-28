@@ -34,7 +34,7 @@ async function instrument() {
     window.samples.push([performance.now(),frame.time])`)
   const entries = catalogue.map(item => {
     const { seed, engine, epoch, speed } = require('../scenes/' + item.id + '/manifest.json')
-    const speeds = engine === '0.3.0-alpha.3' ? require('../scenes/' + item.id + '/speed.json').speeds : undefined
+    const speeds = engine === '0.3.0-alpha.1' ? undefined : require('../scenes/' + item.id + '/speed.json').speeds
     return { ...item, image: item.id + '.png', seed, engine, epoch, speed, speeds }
   })
   await build({

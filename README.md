@@ -33,7 +33,7 @@ Ten artists working in separate Codex chats each studied a different tradition a
 
 [Original judged gallery](https://dills122.github.io/living-paintings/original/) · [Original offline edition](https://github.com/dills122/living-paintings/releases/latest/download/Living-Paintings-Edition-01-alpha1.zip) · [All ten 30-second recordings](https://github.com/dills122/living-paintings/releases/latest/download/Living-Paintings-Motion.zip)
 
-The competition ran on [Living Timeline](https://github.com/dills122/living-timeline) 0.3.0-alpha.1. After judging, all ten artists tested 0.3.0-alpha.3 and chose speed presets. The gallery now saves up to four recent world checkpoints per painting in the browser when available. Speed previews use a separate copy of the world. No account or server-side save is needed.
+The competition ran on [Living Timeline](https://github.com/dills122/living-timeline) 0.3.0-alpha.1. After judging, all ten artists tested 0.3.0-alpha.3 and chose speed presets. The current gallery uses [Ordinary Hours 0.3.0-alpha.4](https://www.npmjs.com/package/ordinary-hours/v/0.3.0-alpha.4) and keeps the same seeds, clocks and browser saves. Each painting retains up to four recent checkpoints when storage is available. Speed previews use a separate copy of the world. No account or server-side save is needed.
 
 ## Build and verify
 
@@ -57,4 +57,6 @@ Open `exhibition/index.html`. The [Pages workflow](.github/workflows/pages.yml) 
 
 Substitute any scene ID from `e01` to `e10`. The source folders include the original artist notes, credits, tests and dated stills. To restore the optional video files referenced by the notes, extract the recordings ZIP at the repository root.
 
-The upgrade is assembled under `runs/engine-upgrade/studio/` from the submitted scenes, the [public viewer](upgrade/gallery/), the [checkpoint runtime](upgrade/jam/), and the [artists’ presets and tests](upgrade/proofs/). See the [engine license](upgrade/engine/LICENSE) and the gallery’s [credits](https://dills122.github.io/living-paintings/credits.txt).
+The upgrade is assembled under `runs/engine-upgrade/studio/` from the submitted scenes, the [public viewer](upgrade/gallery/), the [checkpoint runtime](upgrade/jam/), and the [artists’ presets and tests](upgrade/proofs/). The runtime imports the pinned npm package. Its browser distribution supplies the original scene import paths in the staged copy. The exhibition bundles all code and includes the engine’s MIT license in `credits.txt`. The judged build still uses the archived [alpha.1 engine](engine/).
+
+To check an engine upgrade, run `npm ci` and `npm run build` in two separate checkouts, then run `node upgrade/compare-studios.js /path/to/previous-checkout` from the candidate. This optional test compares all events, daily snapshots and saves over 365 days of wall time at each painting’s live speed. It also loads saves in both directions at review times, every two weeks and at the end of the year.
