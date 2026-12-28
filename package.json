@@ -16,6 +16,7 @@
     "replay:original": "node jam/replay.js"
   },
   "dependencies": {
+    "ordinary-hours": "0.3.0-alpha.4",
     "pixi.js": "8.24.0",
     "three": "0.185.1"
   },

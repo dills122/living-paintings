@@ -15,7 +15,7 @@
   "trace": "The repaired sail carries a triangle of rust-red sacking on every subsequent revolution.",
   "zone": "UTC",
   "seed": "veyr-west-belfry-73",
-  "engine": "0.3.0-alpha.3",
+  "engine": "0.3.0-alpha.4",
   "epoch": "2026-12-28T00:40:00Z",
   "speed": 4,
   "renderer": "Canvas 2D",

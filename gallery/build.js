@@ -6,6 +6,7 @@ import { resolve } from 'node:path'
 import { activateStudio } from '../jam/studio.js'
 import { pathToFileURL, fileURLToPath } from 'node:url'
 import catalogue from './catalogue.json' with { type: 'json' }
+import pkg from '../package.json' with { type: 'json' }
 
 // The judged studio stays reproducible. Build the public gallery from its
 // checkpoint-enabled copy, with the same paths as an isolated studio build.
@@ -14,7 +15,7 @@ const out = resolve(original ? 'original/exhibition' : 'exhibition')
 if (!original) activateStudio()
 const { scene } = await import(pathToFileURL(resolve('jam/scene.js')))
 const { version, buildWorld, worldTime } = await import(pathToFileURL(resolve('jam/runtime.js')))
-const expected = original ? '0.3.0-alpha.1' : '0.3.0-alpha.3'
+const expected = original ? '0.3.0-alpha.1' : pkg.dependencies['ordinary-hours']
 if (version !== expected) throw new Error('Unexpected gallery engine ' + version)
 await mkdir(out, { recursive: true })
 const entries = []
@@ -73,7 +74,7 @@ await build({
 for (const name of ['index.html', 'style.css']) await copyFile('gallery/' + name, out + '/' + name)
 const license = async path => readFile(path, 'utf8')
 await writeFile(out + '/credits.txt', [
-  'Living Paintings / Edition 01', 'Living Timeline ' + version, await license('engine/LICENSE'),
+  'Living Paintings / Edition 01', (original ? 'Living Timeline ' : 'Ordinary Hours ') + version, await license('engine/LICENSE'),
   'Three.js 0.185.1', await license(fileURLToPath(new URL('../LICENSE', import.meta.resolve('three'))))
 ].join('\n\n'))
 console.log('Built', entries.length, 'paintings in', out)

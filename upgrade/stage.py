@@ -6,7 +6,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'upgrade'
 STUDIO = ROOT / 'runs/engine-upgrade/studio'
-VERSION = '0.3.0-alpha.3'
+ENGINE = ROOT / 'node_modules/ordinary-hours'
+VERSION = json.loads((ROOT / 'package.json').read_text())['dependencies']['ordinary-hours']
 
 
 def copy(folder, dest):
@@ -15,12 +16,16 @@ def copy(folder, dest):
 
 
 def main():
+    # The package includes the original scene import paths alongside its new name.
+    if not (ENGINE / 'package.json').is_file() or json.loads(
+            (ENGINE / 'package.json').read_text())['version'] != VERSION:
+        raise SystemExit(f'Run npm ci to install ordinary-hours@{VERSION}')
     STUDIO.mkdir(parents=True, exist_ok=True)
+    copy(ENGINE / 'dist', STUDIO / 'engine')
     for name in ('package.json', 'package-lock.json', '.node-version'):
         shutil.copyfile(ROOT / name, STUDIO / name)
     for name in ('jam', 'gallery'):
         copy(ROOT / name, STUDIO / name)
-    for name in ('engine', 'jam', 'gallery'):
         copy(SOURCE / name, STUDIO / name)
     for name in ('audit.js', 'verify.js', 'observe.cjs'):
         dest = STUDIO / 'director' / name
@@ -36,7 +41,7 @@ def main():
         assert frozen['engine'] == '0.3.0-alpha.1'
         frozen['engine'] = VERSION
         if 'engineRevision' in frozen:
-            frozen['engineRevision'] = '52876688f959805e5b992e86ab5b4a5b0af1acb7'
+            frozen['engineRevision'] = '222cee035ae9856364f282e00ae9ebd5ad99479e'
         if seat == 'starter':
             (dest / 'manifest.json').write_text(json.dumps(frozen, indent=2) + '\n')
             continue
