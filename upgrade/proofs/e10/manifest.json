@@ -1,0 +1,27 @@
+{
+  "id": "e10",
+  "title": "The Floor Keeps Midnight",
+  "style": "Dreamlike Symbolism",
+  "category": "building/interior",
+  "location": "Meridian Hall",
+  "viewpoint": "The west musicians’ balcony, looking over the carved rail at a white oval of salt and the blind arches beyond.",
+  "pitch": "An enormous brass pendulum combs the salt. Each furrow exposes black glass reflecting a night sky beneath the sunlit ceiling. A cam lifts the point every twelfth swing, leaving a pale gap in the widening fan.",
+  "reference": "Fernand Khnopff, The Abandoned City (study 40)",
+  "techniques": [
+    "Thin broken lines pick out the old masonry and the edges of the arches.",
+    "Translucent ochre washes let the upper gallery disappear into dusty air."
+  ],
+  "routine": "The point cuts on the outward traverse and retraces the channel on its return. The bearing turns a little each eight-second swing. The cam holds the point clear through the twelfth swing of each 96-second cycle.",
+  "trace": "Unbroken white lanes interrupt a fan of exposed stars. Salt drifts back into older furrows over 32 swings. Paired banks at the turning points remain longer and grow on later visits.",
+  "zone": "UTC",
+  "seed": "meridian/orris/1849",
+  "engine": "0.3.0-alpha.3",
+  "epoch": "2026-12-28T01:28:00Z",
+  "speed": 1,
+  "renderer": "Canvas 2D",
+  "reviewUTC": [
+    "2026-12-28T01:28:00Z",
+    "2026-12-28T01:29:32Z",
+    "2026-12-28T01:31:29.400Z"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "e06",
+  "title": "The Bite in the Ring",
+  "category": "landscape/park",
+  "style": "Northern Renaissance",
+  "pitch": "From Vlierdam’s watchtower, foreground bundles of willow overlook a great C-shaped breach in the ring dike, enclosed pastures and a high, quiet sea horizon. Carts descend the bank and gulls scatter. At low tide villagers weave willow barriers and tip stone into the breach. Rising water drives them uphill. Fresh wickerwork and pale rubble narrow the opening, so the next tide reaches fewer cottages and leaves a dark waterline on their walls.",
+  "reference": "Pieter Bruegel the Elder, The Return of the Herd",
+  "techniques": [
+    "Layers of translucent earth pigments carry the pastures into the haze.",
+    "Overlapping silhouettes link the procession along the dike to both work crews."
+  ],
+  "location": "Vlierdam, an invented North Sea polder",
+  "viewpoint": "The old watchtower above the south approach",
+  "routine": "Carts deliver stone after workers weave cribs of willow at low tide. Villagers retreat before each returning tide.",
+  "trace": "Stone-filled wickerwork survives high water. Exposed waterlines mark the former flood height. A later spring tide can scour away recent repairs.",
+  "zone": "UTC",
+  "seed": "vlierdam-basket-17",
+  "engine": "0.3.0-alpha.1",
+  "epoch": "2026-12-28T01:30:00Z",
+  "speed": 360,
+  "cycleHours": 12,
+  "renderer": "Canvas 2D",
+  "reviewUTC": [
+    "2026-12-28T02:30:00Z",
+    "2026-12-28T06:45:00Z",
+    "2026-12-28T14:30:00Z"
+  ]
+}

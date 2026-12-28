@@ -1,0 +1,31 @@
+{
+  "id": "e03",
+  "title": "The River Keeps Both Roads",
+  "style": "Urban Impressionism",
+  "category": "city-scale",
+  "location": "Veyra, the North Reach",
+  "zone": "UTC",
+  "seed": "veyra-floe-17",
+  "engine": "0.3.0-alpha.1",
+  "epoch": "2026-12-28T01:12:00Z",
+  "speed": 24,
+  "renderer": "Canvas 2D",
+  "reviewUTC": [
+    "2026-12-28T08:57:08Z",
+    "2026-12-28T09:20:20Z",
+    "2026-12-28T09:43:48Z"
+  ],
+  "reference": "Camille Pissarro, The Boulevard Montmartre on a Winter Morning (study 11)",
+  "techniques": [
+    "Short lavender and buttercream strokes break up the sunlit whites.",
+    "Clusters of hat and coat dabs diminish toward the opposite quay."
+  ],
+  "viewpoint": "From the customs tower over the chimney pots, facing the terraced north bank and a hook of open water.",
+  "routine": "A vermilion steamer crosses every twelve minutes. An ice jam diverts it to the old fish stairs.",
+  "trace": "When the ice jam clears, the main route freezes pale blue beside the dark new cut. After normal service resumes, the disused eastern lead ices over. Ridges pushed up by the four latest cuts remain along the margins.",
+  "approvedPitch": "From the customs tower, a vermilion ferry carves a hook through Veyra’s frozen river. Every twelve minutes passengers gather and the boat crosses. When a jam blocks the main landing the steamer cuts a second channel to the old fish stairs. A dark route and its pale, refrozen twin outlast the obstruction.",
+  "cycleMinutes": 12,
+  "place": "Veyra, the North Reach",
+  "pitch": "A",
+  "source": "Original seeded Canvas 2D painting. The supplied reference board was used for study only."
+}

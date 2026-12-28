@@ -1,0 +1,28 @@
+{
+  "id": "e07",
+  "title": "Daylight by the Ton",
+  "style": "Industrial Romanticism",
+  "category": "landscape/park",
+  "pitch": "From the mudflats at Gull’s Teeth an anchor chain leads to a listing freighter. Cutting torches shower the sand with sparks. A crane lifts successive plates away until the incoming tide calls the crew off. Light pours through the exposed ribs, the shadow shortens and a stack of steel grows on the opposite bank.",
+  "reference": "Philippe-Jacques de Loutherbourg, Coalbrookdale by Night (board 25)",
+  "techniques": [
+    "Break a dark, continuous silhouette against a band of luminous air.",
+    "Build firelit smoke with translucent overlapping masses and turbulent, scumbled edges."
+  ],
+  "location": "Gull’s Teeth shipbreaking beach",
+  "viewpoint": "At the height of a stranded chain on the mudflats, looking past the starboard bow.",
+  "cycleHours": 12,
+  "routine": "Torch crews open the plating. The crane carries each section ashore until the flood tide calls a halt.",
+  "trace": "Daylight between the ribs, a shorter shadow on the flats, another plate on the stack.",
+  "zone": "UTC",
+  "seed": "gulls-teeth/iron-umber/07",
+  "engine": "0.3.0-alpha.3",
+  "epoch": "2026-12-28T01:28:00Z",
+  "speed": 240,
+  "renderer": "Three.js WebGLRenderer + WebGL 2 / GLSL",
+  "reviewUTC": [
+    "2026-12-28T02:16:00Z",
+    "2026-12-28T07:35:00Z",
+    "2026-12-28T20:43:00Z"
+  ]
+}

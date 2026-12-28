@@ -1,0 +1,43 @@
+{
+  "id": "e02",
+  "title": "Where the Snow Stops",
+  "pitch": "B — Beneath a snow-laden pine at Shirasuna Point, a reed cutter turns a golden crescent of reeds into a low fence. The growing drifts show where the work stopped.",
+  "style": "Japanese shin-hanga",
+  "category": "landscape/park",
+  "reference": "Kawase Hasui, Evening snow on the canal (study wall 05)",
+  "techniques": [
+    "Reserve the pale surface of the paper for sunlit snow.",
+    "Cut fine, directional streaks of snow across a succession of lighter silhouettes."
+  ],
+  "location": "Shirasuna Point, fictional coast of Japan",
+  "viewpoint": "On the high dune under a black pine, looking down over the reed bed and winter sea.",
+  "routine": "A cutter harvests reeds each morning and binds them into the fence until heavy snow interrupts the work.",
+  "trace": "The reed bed recedes. Snow banks up behind finished panels while open bays leave dark sand exposed.",
+  "zone": "Asia/Tokyo",
+  "seed": "shirasuna-umikaze-07",
+  "engine": "0.3.0-alpha.1",
+  "engineRevision": "4fefaab7ac5540abfa32bb02c809afe24290fb9c",
+  "epoch": "2026-12-28T01:20:00Z",
+  "speed": 240,
+  "renderer": "Canvas 2D",
+  "credits": {
+    "artwork": "E02. Original geometry, pigments, paper texture and motion drawn in code. No external visual or audio assets.",
+    "study": "Kawase Hasui, Evening snow on the canal, private jam study 05. Visual study only.",
+    "timeline": "Living Timeline by Dylan Steele, MIT. See engine/LICENSE in the kit."
+  },
+  "motion": {
+    "file": "evidence/motion.webm",
+    "startUTC": "2026-12-28T21:30:00Z",
+    "endExclusiveUTC": "2026-12-28T23:30:00Z",
+    "seconds": 30,
+    "fps": 24,
+    "width": 1280,
+    "height": 800,
+    "audio": false
+  },
+  "reviewUTC": [
+    "2026-12-28T21:35:00Z",
+    "2026-12-28T22:18:00Z",
+    "2026-12-29T03:05:00Z"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "e08",
+  "title": "The Sea Keeps the Shape",
+  "style": "Nordic Symbolism",
+  "pitch": "A hooked basalt rock points across Hestgap Lagoon toward a glacier tooth. At flood tide the blade calves, scattering the ivory seabirds. An exposed hollow and the overturned slab in the shallows record the break. Later tides strand fragments around it.",
+  "category": "landscape/park",
+  "reference": "Harald Sohlberg, Winter Night in the Mountains (study 29)",
+  "techniques": [
+    "Broad cobalt ice planes with directional strokes following the flow of the ice",
+    "Ivory seabirds set against the dark glacier to give the wall its scale"
+  ],
+  "location": "Hestgap Lagoon, an invented glacial inlet",
+  "viewpoint": "At the black shingle beach, looking past a hooked rock to the tooth of a tidewater glacier.",
+  "routine": "Each rising tide lifts and turns the ice. A fissure opens until a slab calves, scattering the birds and sending waves ashore.",
+  "trace": "The luminous hollow in the glacier matches the overturned tooth grounded among smaller fragments in the shallows.",
+  "zone": "UTC",
+  "seed": "hestgap-petrel-17",
+  "engine": "0.3.0-alpha.3",
+  "engineRevision": "52876688f959805e5b992e86ab5b4a5b0af1acb7",
+  "epoch": "2026-12-28T01:25:00Z",
+  "speed": 240,
+  "cycleHours": 12,
+  "timeScale": "240× continuous time-lapse, 180 real seconds per tidal cycle",
+  "renderer": "Canvas 2D",
+  "reviewUTC": [
+    "2026-12-28T05:25:00Z",
+    "2026-12-28T07:25:00Z",
+    "2026-12-28T10:25:00Z"
+  ]
+}

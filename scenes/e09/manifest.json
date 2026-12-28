@@ -1,0 +1,28 @@
+{
+  "id": "e09",
+  "title": "Where the Lapwing Rose",
+  "style": "Tonalism",
+  "category": "landscape/park",
+  "reference": "Dwight William Tryon, Evening Landscape (study 36)",
+  "techniques": [
+    "Short broken olive and lavender marks knit the meadow together.",
+    "Thin veils of close-valued colour let distant contours disappear into the air."
+  ],
+  "pitch": "From a low stone stile at Merecombe Hayfield, a dark foreground verge opens onto a sweeping crescent of cut grass beneath a solitary pear tree and a pale, nearly empty horizon. Wind travels through standing hay. Each morning a mower advances another swath, until a lapwing rises abruptly and the mower curves around its nest. An island of tall grass survives amid the widening stubble. Its deliberate outline reveals where someone spared the nest.",
+  "location": "Merecombe Hayfield, an invented downland meadow",
+  "viewpoint": "From the low stone stile, facing the pear tree across the sweep of the scythe",
+  "routine": "Each morning a mower takes another swath until a lapwing rises.",
+  "trace": "The curved swaths leave an island around the nest.",
+  "cycle": "A six-minute day. Three successive morning swaths, then two days of fledging and meadow recovery.",
+  "zone": "UTC",
+  "seed": "merecombe-hay-17",
+  "engine": "0.3.0-alpha.1",
+  "epoch": "2026-12-28T01:30:00Z",
+  "speed": 240,
+  "renderer": "Canvas 2D",
+  "reviewUTC": [
+    "2026-12-28T06:06:00Z",
+    "2026-12-28T07:36:00Z",
+    "2026-12-28T10:18:00Z"
+  ]
+}
