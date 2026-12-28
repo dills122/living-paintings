@@ -1,0 +1,31 @@
+{
+  "id": "e01",
+  "title": "The Miller’s Red Stitch",
+  "style": "Romantic nocturnes",
+  "category": "city-scale",
+  "study": "John Atkinson Grimshaw, Shipping on the Clyde (board 03)",
+  "techniques": [
+    "Tapered spars and threadlike rigging in silhouette against translucent green moonlight",
+    "Scumbled, broken strokes of amber light on rain-darkened roof tiles"
+  ],
+  "location": "Veyr, an invented city on a walled hill",
+  "viewpoint": "Looking east from the west belfry, across the roofs to the rampart mill",
+  "pitch": "A working windmill crosses the moonlit rooftops of Veyr. After a squall the mill turns again, a triangle of red sacking stitched into one torn sail.",
+  "routine": "In each twenty-minute run a sack rises from the rampart, the loft opens and the shaft brakes to unload. The porter takes the next sack from the cart. Every fifth delivery sends the empty cart away for exchange. One squall tears the linen and a lamplit crew mends it on the stopped shaft.",
+  "trace": "The repaired sail carries a triangle of rust-red sacking on every subsequent revolution.",
+  "zone": "UTC",
+  "seed": "veyr-west-belfry-73",
+  "engine": "0.3.0-alpha.3",
+  "epoch": "2026-12-28T00:40:00Z",
+  "speed": 4,
+  "renderer": "Canvas 2D",
+  "reference": "John Atkinson Grimshaw • Shipping on the Clyde, 03",
+  "credits": "Original seeded Canvas 2D artwork. The study was consulted privately. No reproduced images, audio, fonts or external assets.",
+  "cycleMinutes": 20,
+  "review": "The first and last views share a bearing and a point in the unloading cycle. The intervening storm parks the torn wing by the ladder. The red seam remains after the crew leaves.",
+  "reviewUTC": [
+    "2026-12-28T01:04:00Z",
+    "2026-12-28T01:15:00Z",
+    "2026-12-28T01:24:00Z"
+  ]
+}

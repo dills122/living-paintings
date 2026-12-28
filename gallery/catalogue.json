@@ -1,0 +1,72 @@
+[
+  {
+    "id": "e01",
+    "title": "The Miller’s Red Stitch",
+    "style": "Romantic nocturnes",
+    "place": "Veyr",
+    "note": "A miller waits on the wind above the city roofs."
+  },
+  {
+    "id": "e02",
+    "title": "Where the Snow Stops",
+    "style": "Japanese shin-hanga",
+    "place": "Shirasuna Point",
+    "note": "Along a winter beach, the fence is made of the very reeds it shelters."
+  },
+  {
+    "id": "e03",
+    "title": "The River Keeps Both Roads",
+    "style": "Urban Impressionism",
+    "place": "Veyra",
+    "note": "The ferry across the city makes its own road."
+  },
+  {
+    "id": "e04",
+    "title": "A Ring of Straw",
+    "style": "American Precisionism",
+    "place": "Mercy Well Farm, Nebraska",
+    "note": "A circle of green depends on a single moving line of water."
+  },
+  {
+    "id": "e05",
+    "title": "The Last Sleeve",
+    "style": "Domestic Intimism",
+    "place": "6 Wren Passage",
+    "note": "A star quilt waits for the last scraps of blue."
+  },
+  {
+    "id": "e06",
+    "title": "The Bite in the Ring",
+    "style": "Northern Renaissance",
+    "place": "Vlierdam",
+    "note": "On the seaward side of the village, each low tide offers time to work."
+  },
+  {
+    "id": "e07",
+    "title": "Daylight by the Ton",
+    "style": "Industrial Romanticism",
+    "place": "Gull’s Teeth",
+    "note": "A stranded ship comes apart between tides."
+  },
+  {
+    "id": "e08",
+    "title": "The Sea Keeps the Shape",
+    "style": "Nordic Symbolism",
+    "place": "Hestgap Lagoon",
+    "note": "Sea birds gather at the foot of a wall of ice."
+  },
+  {
+    "id": "e09",
+    "title": "Where the Lapwing Rose",
+    "style": "Tonalism",
+    "place": "Merecombe Hayfield",
+    "note": "Haymaking begins beneath a solitary pear tree."
+  },
+  {
+    "id": "e10",
+    "title": "The Floor Keeps Midnight",
+    "style": "Dreamlike Symbolism",
+    "place": "Meridian Hall",
+    "note": "A pendulum sweeps a bed of white salt in the abandoned hall."
+  }
+]

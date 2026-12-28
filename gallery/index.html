@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Living Paintings · Edition 01</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <main id="collection">
+    <header>
+      <div class="edition">
+        <svg viewBox="0 0 44 28" width="44" height="28" aria-hidden="true">
+          <rect x="1" y="1" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="29" cy="14" r="13" fill="currentColor"/>
+        </svg>
+        Edition 01
+      </div>
+      <button id="aboutButton">About the collection</button>
+    </header>
+    <section class="intro">
+      <h1>Living <i>Paintings</i></h1>
+      <p>Ten places that keep changing <br>while you’re away.</p>
+    </section>
+    <div id="grid"></div>
+    <footer><a href="credits.txt">Credits</a><a href="#collection">Back to top ↑</a></footer>
+  </main>
+  <section id="viewer" aria-label="Live painting" hidden>
+    <div class="controls">
+      <button id="back">← Collection</button>
+      <span id="counter" class="edition"></span>
+      <button id="expand" title="Toggle full screen" aria-label="Toggle full screen">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6"/></svg>
+      </button>
+    </div>
+    <div id="stage">
+      <div id="surface"></div>
+      <div id="notice" role="status"></div>
+    </div>
+    <div class="label">
+      <button id="prev" aria-label="Previous painting">←</button>
+      <div aria-live="polite">
+        <h2 id="paintingTitle"></h2>
+        <div id="details"></div>
+        <p id="note"></p>
+      </div>
+      <button id="next" aria-label="Next painting">→</button>
+    </div>
+  </section>
+  <dialog id="about" aria-labelledby="aboutHeading">
+    <form method="dialog"><button aria-label="Close">Close ×</button></form>
+    <div class="edition">Edition 01</div>
+    <h2 id="aboutHeading">A second look</h2>
+    <p>Each of these ten paintings has its own clock. Stay for thirty seconds and follow a movement across the picture. Come back later and look for a detail that gives away what happened in between.</p>
+    <p>Ten artists working in separate Codex chats each studied a different painting tradition. They drew their places in code. The same seed and clock reconstruct each place’s history whenever you arrive.</p>
+    <p>Open a painting to see it live. Use the arrow keys to move between paintings and Escape to return. The time scale beneath each work tells you how quickly its world passes.</p>
+    <a href="credits.txt">Engine and rendering credits</a>
+  </dialog>
+</body>
+</html>

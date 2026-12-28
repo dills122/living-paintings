@@ -1,0 +1,33 @@
+# Keep the original downloads locally. The complete working copy is in brief/.
+/Living-Paintings-Jam.zip
+/Living-Paintings-Kit.zip
+/.serena/
+.DS_Store
+node_modules/
+/handoff/
+/runs/
+# Generated exhibitions, production-only material and the original study collections.
+/exhibition/
+/original/
+/upgrade/exhibition/
+/brief/
+/research/
+/WORKSPACE.md
+/START-HERE.md
+/CONTESTANT.md
+/CLAIMS.md
+/RESULTS.md
+/director/*.md
+/director/pitches/
+/director/package.py
+/director/snapshot.py
+/director/review.html
+/director/export.py
+/jam/*.md
+/jam/review.*
+/upgrade/README.md
+/upgrade/export.py
+/upgrade/compare.js
+/scenes/*/evidence/*.webm
+/docs/private/
+__pycache__/

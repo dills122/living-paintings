@@ -1,0 +1,29 @@
+{
+  "id": "e05",
+  "title": "The Last Sleeve",
+  "style": "Domestic Intimism",
+  "category": "building/interior",
+  "location": "The attic sewing room, 6 Wren Passage (invented)",
+  "viewpoint": "From the windowsill, a scattering of pins leads to the black arch of a treadle machine. A star quilt falls towards the floor beneath a quiet plaster wall.",
+  "reference": "Henri Le Sidaner, La Table dans la verdure (supplied study 17)",
+  "techniques": [
+    "Short overlapping strokes of sage and violet make up the shadows. Each stroke follows the local change in value.",
+    "The pale gingham grid follows the folds of the cotton and reappears in the star with the pearl button."
+  ],
+  "pitch": "The Last Sleeve. In the attic sewing room at 6 Wren Passage, a curtain breathes across a half-finished quilt, carrying its shadow with it. Each evening the brass wheel turns and another star takes shape. One evening the blue scraps run out. The last sleeve disappears from a child's outgrown gingham dress. Its distinctive check completes the unfinished star, with the little pearl cuff button still attached.",
+  "routine": "From 17:40 to 22:10 UTC the needle and wheel work in bursts. Two remnants make two border stars. The third evening is for the last sleeve. Subsequent evenings feed fresh stars into the binding along the left fold.",
+  "trace": "The dress stays sleeveless. Its blue check and pearl button remain in the lower-right point of the central star, while the four newest border blocks record later evenings.",
+  "zone": "UTC",
+  "seed": "wren-passage/pearl-6",
+  "engine": "0.3.0-alpha.1",
+  "epoch": "2026-12-28T01:30:00Z",
+  "speed": 720,
+  "cycle": "24 simulated hours per 120 real seconds",
+  "renderer": "Canvas 2D",
+  "reviewUTC": [
+    "2026-12-30T17:15:00Z",
+    "2026-12-30T19:25:00Z",
+    "2026-12-31T09:20:00Z"
+  ],
+  "credits": "Original code-drawn artwork. Private study 17 informs the marks. No reproductions, external assets, fonts or audio are used."
+}

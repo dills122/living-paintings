@@ -1,0 +1,25 @@
+{
+  "name": "living-paintings-jam",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@10.9.9",
+  "scripts": {
+    "build": "node gallery/build.js",
+    "build:release": "node gallery/build.js --release",
+    "build:original": "node gallery/build.js --original",
+    "check": "npm test && node director/verify.js --source-only && python3 upgrade/stage.py && node --test upgrade/playback.test.js && cd runs/engine-upgrade/studio && node director/verify.js --source-only && node --test scenes/e*/upgrade.test.js",
+    "test": "node --test jam/parcel.test.js",
+    "preview": "node jam/studio.js preview",
+    "preview:original": "node jam/preview.js",
+    "replay": "node jam/studio.js replay",
+    "replay:original": "node jam/replay.js"
+  },
+  "dependencies": {
+    "pixi.js": "8.24.0",
+    "three": "0.185.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
