@@ -1,6 +1,6 @@
 import { createWorld, openWorld, HOUR } from 'ordinary-hours'
 
-export const version = '0.3.0-alpha.4'
+export const version = '0.3.0-alpha.7'
 
 export function worldTime({ epoch, speed }, now = Date.now()) {
   const origin = Date.parse(epoch)
