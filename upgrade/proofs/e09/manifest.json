@@ -16,7 +16,7 @@
   "cycle": "A six-minute day. Three successive morning swaths, then two days of fledging and meadow recovery.",
   "zone": "UTC",
   "seed": "merecombe-hay-17",
-  "engine": "0.3.0-alpha.4",
+  "engine": "0.3.0-alpha.7",
   "epoch": "2026-12-28T01:30:00Z",
   "speed": 240,
   "renderer": "Canvas 2D",

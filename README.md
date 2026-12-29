@@ -33,7 +33,7 @@ Ten artists working in separate Codex chats each studied a different tradition a
 
 [Original judged gallery](https://dills122.github.io/living-paintings/original/) · [Original offline edition](https://github.com/dills122/living-paintings/releases/latest/download/Living-Paintings-Edition-01-alpha1.zip) · [All ten 30-second recordings](https://github.com/dills122/living-paintings/releases/latest/download/Living-Paintings-Motion.zip)
 
-The competition ran on [Living Timeline](https://github.com/dills122/living-timeline) 0.3.0-alpha.1. After judging, all ten artists tested 0.3.0-alpha.3 and chose speed presets. The current gallery uses [Ordinary Hours 0.3.0-alpha.4](https://www.npmjs.com/package/ordinary-hours/v/0.3.0-alpha.4) and keeps the same seeds, clocks and browser saves. Each painting retains up to four recent checkpoints when storage is available. Speed previews use a separate copy of the world. No account or server-side save is needed.
+The competition ran on [Living Timeline](https://github.com/dills122/living-timeline) 0.3.0-alpha.1. After judging, all ten artists tested 0.3.0-alpha.3 and chose speed presets. The current gallery uses [Ordinary Hours 0.3.0-alpha.7](https://www.npmjs.com/package/ordinary-hours/v/0.3.0-alpha.7) and keeps the same seeds, clocks and browser saves. Each painting retains up to four recent checkpoints when storage is available. Speed previews use a separate copy of the world. No account or server-side save is needed.
 
 ## Build and verify
 
