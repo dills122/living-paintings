@@ -15,7 +15,7 @@
   "trace": "Stone-filled wickerwork survives high water. Exposed waterlines mark the former flood height. A later spring tide can scour away recent repairs.",
   "zone": "UTC",
   "seed": "vlierdam-basket-17",
-  "engine": "0.3.0-alpha.7",
+  "engine": "1.0.0-rc.1",
   "epoch": "2026-12-28T01:30:00Z",
   "speed": 360,
   "cycleHours": 12,

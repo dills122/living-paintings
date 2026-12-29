@@ -41,7 +41,7 @@ def main():
         assert frozen['engine'] == '0.3.0-alpha.1'
         frozen['engine'] = VERSION
         if 'engineRevision' in frozen:
-            frozen['engineRevision'] = '597ab2e43e944f8699f6d1ae3ac919c117ae7ab1'
+            frozen['engineRevision'] = 'c2b847e5c3dec4cdd84929ee7e0255c05a7dae2d'
         if seat == 'starter':
             (dest / 'manifest.json').write_text(json.dumps(frozen, indent=2) + '\n')
             continue
