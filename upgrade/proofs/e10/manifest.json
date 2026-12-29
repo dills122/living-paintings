@@ -15,7 +15,7 @@
   "trace": "Unbroken white lanes interrupt a fan of exposed stars. Salt drifts back into older furrows over 32 swings. Paired banks at the turning points remain longer and grow on later visits.",
   "zone": "UTC",
   "seed": "meridian/orris/1849",
-  "engine": "0.3.0-alpha.4",
+  "engine": "0.3.0-alpha.7",
   "epoch": "2026-12-28T01:28:00Z",
   "speed": 1,
   "renderer": "Canvas 2D",
