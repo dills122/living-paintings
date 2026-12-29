@@ -6,7 +6,7 @@
   "location": "Veyra, the North Reach",
   "zone": "UTC",
   "seed": "veyra-floe-17",
-  "engine": "0.3.0-alpha.7",
+  "engine": "1.0.0-rc.1",
   "epoch": "2026-12-28T01:12:00Z",
   "speed": 24,
   "renderer": "Canvas 2D",
